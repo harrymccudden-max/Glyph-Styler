@@ -1,15 +1,15 @@
 # Glyph Styler
 
-An independent editor for the 13 × 13 rear Glyph Matrix on the Nothing Phone (4a) Pro. Create custom text, icons, animations and drawings, then play them on the phone or preview them on another Android device.
+An independent editor for the rear Glyph Matrix on the Nothing Phone (4a) Pro. Create custom text, icons, animations and drawings, then play them on the phone.
 
 **[Download the v3.3 APK](https://github.com/harrymccudden-max/Glyph-Styler/releases/download/V3.3/GlyphStyler-v3.3.apk)** · **[Android Studio project and documentation](https://github.com/harrymccudden-max/Glyph-Styler/releases/download/V3.3/GlyphStyler-v3.3-AndroidStudio.zip)**
 
 ## Features
 
-- **Text and icons:** 12 typefaces, 36 general icons, plus Lambda and Crowbar.
+- **Text and icons:** 12 typefaces, 38 icons.
 - **Motion:** 19 effects with speed, rotation and reverse controls.
 - **Drawing:** Up to 24 frames and 64 undo steps; save designs locally.
-- **Calls:** Assign a Glyph design to the default cellular ringtone and choose a fallback. Optional call monitoring and ringtone changes require the relevant Android permissions.
+- **Calls:** Assign a Glyph design to the default cellular ringtone and choose a fallback. Optional call monitoring and ringtone changes require the relevant Android permissions. (experimental)
 - **Playback controls:** Foreground playback, timed background sessions, brightness controls and optional battery-saving settings.
 
 ## Compatibility
