@@ -2,7 +2,7 @@
 
 An independent editor for the rear Glyph Matrix on the Nothing Phone (4a) Pro. Create custom text, icons, animations and drawings, then play them on the phone.
 
-**[Download the v3.3 APK](https://github.com/harrymccudden-max/Glyph-Styler/releases/download/V3.3/GlyphStyler-v3.3.apk)** · **[Android Studio project and documentation](https://github.com/harrymccudden-max/Glyph-Styler/releases/download/V3.3/GlyphStyler-v3.3-AndroidStudio.zip)**
+**[Download the v3.3 APK](https://github.com/harrymccudden-max/Glyph-Styler/releases/download/V3.3/GlyphStyler-v3.3.apk)** · [VirusTotal scan](https://www.virustotal.com/gui/file/957c90bf8a601aed7659dceb6c59db6ab4bf022d82936df7546328c0f7b7acc7?nocache=1) · **[Android Studio project and documentation](https://github.com/harrymccudden-max/Glyph-Styler/releases/download/V3.3/GlyphStyler-v3.3-AndroidStudio.zip)**
 
 ## Features
 
